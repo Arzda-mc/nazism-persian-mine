@@ -4,7 +4,7 @@
   - Tries common filename casing variants for the site's images and music.
 */
 
-const CACHE_NAME = "persian-mine-v10";
+const CACHE_NAME = "persian-mine-v11";
 const ROOT_FILES = ["./", "./index.html", "./ranks.html"];
 
 const ASSET_CANDIDATES = {
